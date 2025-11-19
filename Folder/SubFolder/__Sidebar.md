@@ -9,3 +9,6 @@
 * [TestNeu](TestNeu)  
   * [Topic](TestNeu#topic)  
     * [Another Topic](TestNeu#another-topic)  
+**Quick Navigation**  
+  [Linking](Hello)  
+  [Topic](AnotherHallo)  
